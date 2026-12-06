@@ -2,17 +2,17 @@
 
 Public Android release APK distribution for Kortix Mobile (`com.kortix.application`, `arm64-v8a`).
 
-## Latest Release: v1.6.50 (versionCode 7)
+## Latest Release: v1.6.51 (versionCode 8)
 
-- **Direct APK Download**: https://github.com/MMUU6699/kortix-android-releases/raw/main/kortix-v1.6.50.apk
-- **Source Commit**: `MMUU6699/CompanyOS@eba4aa2273fe1cc3fd0e9ab4bac19982a0d71dda` (tag `android-v1.6.50`)
-- **Size**: `89,751,930` bytes (`85.6 MiB`)
+- **Direct Public APK Download**: https://raw.githubusercontent.com/MMUU6699/kortix-android-releases/main/kortix-v1.6.51.apk
+- **Source Commit**: `MMUU6699/CompanyOS@0b876064` (tag `android-v1.6.51`)
+- **Size**: `89,765,018` bytes (`85.6 MiB`)
 - **ABI**: `arm64-v8a`
-- **SHA-256**: `1c6888a520a8b01b234855dff0cda6c84daf0af7bb3f80cf853211fa18209736`
+- **SHA-256**: `47546eb6b38465ec60cd69b06c2aa1d55fd837a1dc187e43c08dde08073d1004`
 
 ### Highlights
 
-- Flush `44dp` concentric `ComputerDock` crown inside `ComputerDockShell` with inline live browser micro-preview, tabular step count, and 1-tap `Live` / `Wake` actions.
-- 5-layer Reanimated cardiac-rhythm `VitalPulseOrb` (`heartbeat`, `breathe`, `steady`, `dormant`, `alert`) with light/dark parity and `reducedMotion` support.
-- Redesigned `ComputerSheet`: suppresses stray voxl floating HUD, zero-overlap integrated Live control bar, humanized `My Kortix` header, flat mode tabs, multi-surface filters, chronological step list quick-jump, and 1-tap Copy.
-- Synchronized all 6 mobile version sites to `1.6.50` (`versionCode 7`).
+- Official MIT-licensed `live-status-loading.json` from `Simpleyyt/ai-manus` played at `speed=2` via `lottie-react-native` (`ManusLiveStatusOrb`) strictly during active `Working`, with static states for `Ready`, `Waiting`, `Waking`, `Stopped`/`Offline`, and `Error`.
+- Manus-inspired 3-plane floating miniature computer card (`64×44dp`, `+8dp` protrusion, soft elevation) above the `46dp` recessed status tray, supporting live validated screenshots, miniature terminal/file/browser/MCP previews, and honest inactive/ready monitor placeholder.
+- Real session phase binding (`pendingQuestions`/`pendingPermissions` -> `Waiting`, latest turn `error` -> `Error`) and behavior-based tool classification excluding delegation (`agent`, `agent_spawn`, `task`, `session_spawn`) while preserving `agent-browser`, `kortix_connectors`, `kortix_apps`, `kortix_artifacts`, and `kortix_drives`.
+- Untouched `SessionChatInput` / `Composer` and preserved `ComputerSheet` `Live view` & `Take control`.
