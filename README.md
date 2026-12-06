@@ -2,22 +2,22 @@
 
 Direct public signed `arm64-v8a` Release APK downloads for `MMUU6699/CompanyOS` (`dev`).
 
-## Latest — `v1.6.54` (`versionCode 11`)
+## Latest — `v1.6.55` (`versionCode 12`)
 
-- **Direct Public Download**: https://raw.githubusercontent.com/MMUU6699/kortix-android-releases/main/kortix-v1.6.54.apk
-- **GitHub Release**: https://github.com/MMUU6699/kortix-android-releases/releases/tag/android-v1.6.54
-- **Size**: `89,834,182` bytes (`85.67 MiB`)
-- **SHA-256**: `006a01c389c554d2e728b7ab917bd190d765081cf78a7335e76d925c0db43eff`
-- **Source Commit (`MMUU6699/CompanyOS` `dev`)**: `39c1749c` (`android-v1.6.54`)
+- **Direct Public Download**: https://raw.githubusercontent.com/MMUU6699/kortix-android-releases/main/kortix-v1.6.55.apk
+- **GitHub Release**: https://github.com/MMUU6699/kortix-android-releases/releases/tag/android-v1.6.55
+- **Size**: `89,842,186` bytes (`85.68 MiB`)
+- **SHA-256**: `7e1fed7ca8dd7efb9cfce023b1c807a4fb7dcf7ea926c6d7008363ce28acce79`
+- **Source Commit (`MMUU6699/CompanyOS` `dev`)**: `7bf86149` (`android-v1.6.55`)
 
-### Changes in `v1.6.54`
-- Wired the primary **Live Voice Waveform button** and project-level full-screen **`LiveVoiceScreen`** across **`ProjectHome`** (app launch / New Session screen), **`SessionConnecting`**, and **`SessionPage`**.
-- Fixed **`ProjectHome`** (`HomeComposer`) draft clearing on accepted send (clears displayed text, paste tiles, persisted store, and Android IME buffer once; retains draft on pre-acceptance failure).
-- Fixed **`ParticlesOrb`** Skia paints to use unambiguous 6-digit hex + `setAlphaf` and luminous Kortix purple/blue/white `THEME` tones matching `voiceorbs.vercel.app/orbs/particles-orb`.
-- Aligned **`LiveVoiceScreen`** bottom calm controls with centered 64pt Mic Mute/Interrupt button above the Agent pill · Speaker toggle · End Call X bar, with localized Arabic/English error feedback (`404`, `503`, `402`, `429`, mic permission).
-- Routed mobile voice start/end calls through `@kortix/sdk`'s `authenticatedRequest` (zero SDK-boundary violations).
+### Changes in `v1.6.55`
+- Added HUMAIN Voice speaker, Arabic dialect (`ars` Saudi, `apc` Levantine, `arz` Egyptian, `ary` Moroccan), and Nebula delivery emotion (`generation_config.emotion`: `neutral`, `happy`, `sad`, `angry`, `fearful`, `surprised`, `whisper`) selectors in **`LiveVoiceScreen`** + live `config` WebSocket sync in **`useLiveVoiceCall`** and **`voice-ws.ts`**.
+- Removed the duplicate top `Auto` pill and bottom-left agent settings button (`mykortix`) in **`LiveVoiceScreen`**, unifying bottom controls into a centered 3-button bar (`Speaker` · `Mic 64pt` · `End Call X`).
+- Fixed Android descender clipping (`g` in `English` and other `variant="small"` labels) using `leading-5` in **`LiveVoiceScreen`**.
+- Deployed `kortix-api` on Railway (`c9ced7f3`) with `HUMAIN_VOICE_API_KEY` configured and verified `/v1/health`, `/v1/workspaces/.../voice/start`, and `wss://.../v1/voice/ws`.
 
 ## Previous Releases
+- `v1.6.54` (`versionCode 11`): https://raw.githubusercontent.com/MMUU6699/kortix-android-releases/main/kortix-v1.6.54.apk
 - `v1.6.53` (`versionCode 10`): https://raw.githubusercontent.com/MMUU6699/kortix-android-releases/main/kortix-v1.6.53.apk
 - `v1.6.52` (`versionCode 9`): https://raw.githubusercontent.com/MMUU6699/kortix-android-releases/main/kortix-v1.6.52.apk
 - `v1.6.51` (`versionCode 8`): https://raw.githubusercontent.com/MMUU6699/kortix-android-releases/main/kortix-v1.6.51.apk
