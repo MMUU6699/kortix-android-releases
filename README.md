@@ -2,17 +2,17 @@
 
 Public Android release APK distribution for Kortix Mobile (`com.kortix.application`, `arm64-v8a`).
 
-## Latest Release: v1.6.52 (versionCode 9)
+## Latest Release: v1.6.53 (versionCode 10)
 
-- **Direct Public APK Download**: https://raw.githubusercontent.com/MMUU6699/kortix-android-releases/main/kortix-v1.6.52.apk
-- **Source Commit**: `MMUU6699/CompanyOS@4227d234` (tag `android-v1.6.52`)
-- **Size**: `89,775,098` bytes (`85.62 MiB`)
+- **Direct Public APK Download**: https://raw.githubusercontent.com/MMUU6699/kortix-android-releases/main/kortix-v1.6.53.apk
+- **Source Commit**: `MMUU6699/CompanyOS@f25880a8` (tag `android-v1.6.53`)
+- **Size**: `89,823,286` bytes (`85.66 MiB`)
 - **ABI**: `arm64-v8a`
-- **SHA-256**: `60bcedc129b43771a07286b221ea12dc58cf4f7192ebffed98bbea112fbc82ae`
+- **SHA-256**: `7cc672b366520cf94453a76b4eac8f4453e18f88d10b550cef60a5660256ea22`
 
 ### Highlights
 
-- **Active-Only ComputerDock Lifecycle**: Appears strictly while the agent is actively executing in the current session, and automatically disappears (removing tray, border, shadow, card, thumbnail, and 54dp slot together) when finished, stopped, cancelled, errored, offline, or waiting for user input/permission — never leaving `"Ready · Reading page"` or stale screenshots above `SessionChatInput`.
-- **Cross-Turn Anti-Stale Isolation**: Separates `currentRunStep` (current live turn only) from `activeStep` (full history) and resets `useDesktopThumbnail` per `turnId` with `3.5s` timeout + PNG/JPEG/WEBP magic-byte validation.
-- **Redesigned Adaptive `ComputerSheet`**: Removes the bulky `Live view | Steps` segmented bar in favor of a calm header (`X`, `My Kortix's computer`, compact `[🖥️ ▾]` menu), one adaptive central activity card (Browser Live + floating `Take control` pill with `4s` probe timeout + `4.5s` paint watchdog + honest `Last snapshot · View only` fallback, structured MCP `Arguments`/`Result` card, Terminal/Files cards), 2-line honest present/past tense description, and an interactive timeline scrubber (`• Live` strictly while live, `Jump to live` when scrubbed back, `Finished · X / Y` after completion without force-closing open sheets).
-- **Zero Collateral Scope**: `SessionChatInput`, `Composer`, chat transcript layout, and backend remain completely untouched.
+- **Stuck Sent-Text Root Fix (`ComputerDockShell` + `SessionChatInput` + `useComposerDraft`)**: Eliminates React unmount/remount of `SessionChatInput` across idle/busy transitions, synchronously clears persisted drafts and Android Fabric IME composing text on send, restores unsent drafts cleanly on pre-acceptance failure, and isolates drafts per `sessionId`.
+- **Unified Single Primary Action Button (Mobile + Web)**: One circular button in the trailing slot swaps cleanly between **Start Live Voice Call** (idle + empty, distinct from Dictation mic), **Send (`↑`)** (idle + content), and **Stop (`■`)** (busy, even when typing a new draft — Stop preserves the draft without sending).
+- **Server-Backed HUMAIN Live Voice + MIT `ParticlesOrb` (Mobile + Web)**: Full-screen calm Live Voice UI with the MIT 720-particle 3D Fibonacci `ParticlesOrb` rendered natively via `@shopify/react-native-skia`, wired to Kortix `/v1/voice/ws` (one-time opaque ticket auth, real Kortix session agent & permissions, HUMAIN Realtime ASR `codeswitch` Arabic/English + Nebula TTS 24 kHz playback, speaker/earpiece routing via `MODIFY_AUDIO_SETTINGS`, mic permission gate, mute, barge-in, and full teardown on close).
+- **`ComputerSheet` Stability**: 300 ms trailing busy debounce + running-step coherence eliminates `Finished`/`Live` flicker on terminal steps, and completed Browser steps without screenshots expand structured command/page details cleanly instead of leaving an empty void.
